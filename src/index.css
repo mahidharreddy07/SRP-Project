@@ -1,0 +1,246 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+@import '@fontsource/noto-sans-telugu/400.css';
+@import '@fontsource/noto-sans-telugu/600.css';
+
+/* Drafting-board palette */
+@theme {
+  --color-paper: #f6f5f0;
+  --color-paper-2: #ecebe3;
+  --color-paper-3: #e2e0d5;
+  --color-ink: #14171a;
+  --color-ink-soft: #4a5057;
+  --color-ink-faint: #7b8088;
+  --color-rule: #cfcbbd;
+  --color-cobalt: #1d4ed8;
+  --color-cobalt-dark: #1e3a8a;
+  --color-cobalt-tint: #dbe5fb;
+  --color-good: #0f766e;
+  --color-warn: #b45309;
+  --color-danger: #b91c1c;
+  --font-sans: 'Inter Variable', 'Noto Sans Telugu', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    font-feature-settings: 'cv11', 'ss01';
+    min-height: 100dvh;
+    background-color: var(--color-paper);
+    /* faint drafting grid */
+    background-image:
+      linear-gradient(to right, rgb(29 78 216 / 0.045) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(29 78 216 / 0.045) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-cobalt);
+    outline-offset: 2px;
+  }
+  button {
+    cursor: pointer;
+  }
+  button:disabled {
+    cursor: not-allowed;
+  }
+  /* 16px inputs stop iOS Safari zooming on focus */
+  input,
+  select,
+  textarea {
+    font-size: 16px;
+  }
+  @media (min-width: 640px) {
+    input,
+    select,
+    textarea {
+      font-size: 14px;
+    }
+  }
+}
+
+@layer components {
+  /* Tabular monospace numerals for every dimension, weight, count and ₹ amount */
+  .num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.01em;
+  }
+  .label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-ink-soft);
+  }
+  .panel {
+    background: rgb(255 255 255 / 0.55);
+    border: 1px solid var(--color-rule);
+    border-radius: 6px;
+  }
+  .panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.625rem 0.875rem;
+    border-bottom: 1px solid var(--color-rule);
+    background: var(--color-paper-2);
+    border-radius: 6px 6px 0 0;
+  }
+  .field {
+    width: 100%;
+    min-height: 44px;
+    border: 1px solid var(--color-ink-faint);
+    border-radius: 4px;
+    background: #fff;
+    padding: 0 0.625rem;
+    color: var(--color-ink);
+  }
+  .field:focus {
+    border-color: var(--color-cobalt);
+    outline: 2px solid rgb(29 78 216 / 0.25);
+    outline-offset: 0;
+  }
+  .field[aria-invalid='true'] {
+    border-color: var(--color-danger);
+    background: #fff5f5;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    min-height: 44px;
+    padding: 0 0.9rem;
+    border-radius: 4px;
+    border: 1px solid var(--color-ink);
+    background: #fff;
+    color: var(--color-ink);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.15;
+    text-align: center;
+    transition: background 0.12s, color 0.12s, transform 0.05s;
+  }
+  .btn:hover:not(:disabled) {
+    background: var(--color-paper-2);
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+  .btn:disabled {
+    opacity: 0.45;
+  }
+  .btn-primary {
+    background: var(--color-cobalt);
+    border-color: var(--color-cobalt-dark);
+    color: #fff;
+  }
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-cobalt-dark);
+  }
+  .btn-ink {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+  .btn-ink:hover:not(:disabled) {
+    background: #2a3036;
+  }
+  .btn-sm {
+    min-height: 36px;
+    padding: 0 0.65rem;
+    font-size: 12px;
+  }
+  .chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 36px;
+    padding: 0 0.7rem;
+    border: 1px solid var(--color-ink-faint);
+    border-radius: 999px;
+    background: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .chip[aria-pressed='true'],
+  .chip[aria-selected='true'] {
+    background: var(--color-ink);
+    border-color: var(--color-ink);
+    color: var(--color-paper);
+  }
+}
+
+/* Hatch patterns referenced by the SVG drawings */
+.hatch-line {
+  stroke: var(--color-ink);
+  stroke-width: 1;
+}
+
+/* ---------------------------------------------------------------- */
+/* Print: only the job card                                           */
+/* ---------------------------------------------------------------- */
+/* #print-root hosts the job-card modal on screen (fixed overlay) and is the only thing printed. */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+    background-image: none !important;
+  }
+  #root {
+    display: none !important;
+  }
+  #print-root {
+    display: block !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .jobcard-overlay {
+    position: static !important;
+    background: #fff !important;
+    padding: 0 !important;
+    overflow: visible !important;
+  }
+  .jobcard-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .jobcard-sheet * {
+    color: #000 !important;
+  }
+  .jobcard-sheet table,
+  .jobcard-sheet svg {
+    break-inside: avoid;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
