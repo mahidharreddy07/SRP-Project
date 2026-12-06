@@ -30,7 +30,7 @@ export function TitleBlock({ template: t, cluster, estimate: e, gradeName, scale
   return (
     <div className="num grid grid-cols-6 border-2 border-ink bg-white/70 text-[11px]" aria-label="Engineering title block">
       <div className={`${cell} col-span-6 flex items-center justify-between bg-ink text-paper sm:col-span-2`}>
-        <span className="text-[13px] font-extrabold tracking-tight">KalaCraft // FabOS</span>
+        <span className="text-[13px] font-extrabold tracking-tight">KalaCraft</span>
         <span className="text-[9px] opacity-70">NSS · SRP</span>
       </div>
       <div className={`${cell} col-span-6 sm:col-span-4`}>

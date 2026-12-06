@@ -1,5 +1,5 @@
 /**
- * KalaCraft // FabOS — core domain model.
+ * KalaCraft — core domain model.
  *
  * Conventions
  *  - All lengths are stored in millimetres (mm) internally; the UI converts to ft / m for display.

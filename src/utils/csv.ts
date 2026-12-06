@@ -34,7 +34,7 @@ export function bomCsv(args: { estimate: Estimate; template: ProductTemplate; cl
   const { estimate: e, template: t, cluster: c, gradeName } = args;
   const q = e.quote;
   const rows: Cell[][] = [
-    ['KalaCraft // FabOS — BOM export'],
+    ['KalaCraft — BOM export'],
     ['Product', t.name.en],
     ['Cluster', c.name.en],
     ['Material grade', gradeName],

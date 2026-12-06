@@ -34,7 +34,7 @@ export function jobCardText(d: JobCardData): string {
   const e = d.estimate;
   const q = e.quote;
   const L: string[] = [];
-  L.push(`KALACRAFT // FABOS — JOB CARD ${d.orderId ?? '(draft)'}`);
+  L.push(`KALACRAFT — JOB CARD ${d.orderId ?? '(draft)'}`);
   L.push(`${d.template.name.en} / ${d.template.name.te}`);
   L.push(`Cluster: ${d.cluster.name.en}`);
   L.push(`Date: ${dateShort(d.createdAt)} · Ready in ~${e.leadTimeDays} days (${dateShort(addDays(d.createdAt, e.leadTimeDays))})`);
@@ -140,7 +140,7 @@ export function JobCard({ data, onClose }: { data: JobCardData; onClose: () => v
         {/* Header */}
         <div className="flex flex-wrap items-start justify-between gap-3 border-b-2 border-ink pb-2">
           <div>
-            <div className="text-[11px] font-bold tracking-widest text-cobalt">KALACRAFT // FABOS · NSS SRP</div>
+            <div className="text-[11px] font-bold tracking-widest text-cobalt">KALACRAFT · NSS SRP</div>
             <h2 className="text-2xl font-extrabold leading-tight">JOB CARD <span className="num text-cobalt">{data.orderId ?? 'DRAFT'}</span></h2>
             <div className="text-[13px] font-semibold"><Loc text={t.name} /></div>
           </div>
