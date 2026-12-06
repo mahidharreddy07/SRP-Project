@@ -157,7 +157,7 @@ const S = {
   'val.number': { en: 'Enter a number', te: 'సంఖ్య నమోదు చేయండి' },
   'val.integer': { en: 'Whole number only', te: 'పూర్ణ సంఖ్య మాత్రమే' },
   'issues.title': { en: 'Checks', te: 'తనిఖీలు' },
-  'foot.srp': { en: 'Socially Relevant Project · NSS Unit · ABC Institute', te: 'సామాజిక ప్రాధాన్య ప్రాజెక్ట్ · NSS యూనిట్ · ABC ఇన్‌స్టిట్యూట్' },
+  'foot.srp': { en: 'Socially Relevant Project · NSS Unit · IIT Tirupati', te: 'సామాజిక ప్రాధాన్య ప్రాజెక్ట్ · NSS యూనిట్ · ABC ఇన్‌స్టిట్యూట్' },
   'foot.theme': { en: 'Theme: Artisans, Industries and Livelihood', te: 'థీమ్: కళాకారులు, పరిశ్రమలు & జీవనోపాధి' },
   'foot.disclaimer': { en: 'Rates and norms are illustrative field-study defaults. Quotes are ex-GST estimates, not binding offers.', te: 'రేట్లు, ప్రమాణాలు నమూనా మాత్రమే. ధరలు GST లేకుండా అంచనాలు, తప్పనిసరి ఆఫర్లు కావు.' },
   'jc.title': { en: 'JOB CARD', te: 'జాబ్ కార్డ్' },

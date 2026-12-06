@@ -1,9 +1,9 @@
-# KalaCraft // FabOS
+# KalaCraft 
 
 Parametric CAD blueprint viewer · 1D stock-nesting optimiser · material cost estimator · floor job-order tracker
 for small workshops and artisan clusters around **Tirupati, Andhra Pradesh**.
 
-> Socially Relevant Project (SRP) — NSS Unit, ABC Institute
+> Socially Relevant Project (SRP) — NSS Unit, IIT Tirupati
 > Theme: *Artisans, Industries and Livelihood*
 
 | Cluster type | What it covers |

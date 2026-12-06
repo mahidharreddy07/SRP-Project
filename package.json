@@ -2,7 +2,7 @@
   "name": "kalacraft-fabos",
   "version": "1.0.0",
   "private": true,
-  "description": "KalaCraft // FabOS — parametric CAD blueprint viewer, 1D stock-nesting optimizer, cost estimator and floor job-order tracker for Tirupati-region artisan workshops (NSS SRP).",
+  "description": "KalaCraft  — parametric CAD blueprint viewer, 1D stock-nesting optimizer, cost estimator and floor job-order tracker for Tirupati-region artisan workshops (NSS SRP).",
   "type": "module",
   "scripts": {
     "dev": "vite",
